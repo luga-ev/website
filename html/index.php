@@ -33,7 +33,7 @@
 require_once  '../includes/Parsedown/Parsedown.php';
 ini_set('Display-Errors', 'on');
 
-$ref = $_GET['ref'];
+$ref = $_GET['ref'] ?? '';
 
 if (empty($ref))	$ref = 'start/';
 $menu = new menu($ref);
@@ -162,7 +162,7 @@ echo join(' | ', $menu_entry_list);
 $subname = $menu->sub;
 //echo "item: $mainname $subname\n";
 $menu_entry_list = array();
-foreach ($menu->menu[$menu->main]['sub'] as $key => $submenue)	{
+foreach ($menu->menu[$menu->main]['sub'] ?? [] as $key => $submenue)	{
 	if($subname == $key)	{
 		$active_u_class = 'class="u-selected"';
 	} else {
