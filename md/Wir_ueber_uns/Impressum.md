@@ -2,10 +2,10 @@
 
 ###Adresse
 **Linux User Group Augsburg (LUGA) e.V.**  
-Martin Vill
-Zollhausstraße 14
+Martin Vill  
+Zollhausstraße 14  
 86405 Meitingen  
-E-Mail: info at luga.de
+E-Mail: info at luga.de  
 **Die Treffen finden nicht in Meitingen statt, sondern in <a href="/Treffen/Treffpunkt/">den Räumen der TUXEDO Computers GmbH</a>.**
 
 Registergericht: Amtsgericht Augsburg  
@@ -13,17 +13,23 @@ Registernummer: VR 2092
   
 **Vertretungsberechtigter Vorstand**  
 
-| | |
-|-|-|
-| Martin Vill (1. Vorsitzender)<br>Zollhausstraße 14<br>86405 Meitingen<br>E-Mail: vill at luga.de | Karsten Nordsiek (2. Vorsitzender)<br>Immelmannstraße 5<br>86159 Augsburg<br>E-Mail: nordsiek at luga.de
+Martin Vill (1. Vorsitzender)  
+Zollhausstraße 14  
+86405 Meitingen  
+E-Mail: vill at luga.de
+
+Georg Gottleuber (2. Vorsitzender)  
+E-Mail: georg at luga.de
   
 **Weitere Vorstandsmitglieder**  
 Klaus Jahn (Kassenführer)  
-Heidi Jovanovic (Schriftführerin) 
+Matthias Göbel (Schriftführer) 
 
 **Beisitzer**  
 Dr. Jörg Lehmann  
-Ingo Blechschmidt  
+Michael Rieß  
+Karsten Nordsiek  
+Maximilian Arnold
 
 Inhaltlich Verantwortlicher gemäß § 6 MDStV: Dr. Jörg Lehmann
 

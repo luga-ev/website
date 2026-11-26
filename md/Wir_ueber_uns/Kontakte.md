@@ -26,7 +26,9 @@ Matthias Göbel (Schriftführer)
 **Beisitzer**  
 Dr. Jörg Lehmann  
 Michael Rieß  
-Karsten Nordsiek
+Karsten Nordsiek  
+Maximilian Arnold
+
 
 Inhaltlich Verantwortlicher gemäß § 6 MDStV: Dr. Jörg Lehmann
 
