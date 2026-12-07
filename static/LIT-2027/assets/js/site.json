@@ -1,0 +1,6 @@
+{
+  "name": "Augsburger Linux-Infotag 2027",
+  "baseurl": "/static/LIT-2027",
+  "pages": ["/static/LIT-2027/location/","/static/LIT-2027/cfp/","/static/LIT-2027/"],
+  "assets": ["/static/LIT-2027/assets/css/main.css?t=1796671980","/static/LIT-2027/assets/js/data.json","/static/LIT-2027/assets/js/site.json","/static/LIT-2027/assets/Banner.svg","/static/LIT-2027/assets/icons/do_not_record.svg","/static/LIT-2027/assets/icons/en.svg","/static/LIT-2027/assets/icons/live.svg","/static/LIT-2027/assets/images/banner-quer-orig.svg","/static/LIT-2027/assets/images/banner-quer.svg","/static/LIT-2027/assets/images/carousel1.jpg","/static/LIT-2027/assets/images/carousel2.jpg","/static/LIT-2027/assets/images/carousel3.jpg","/static/LIT-2027/assets/images/carousel4.jpg","/static/LIT-2027/assets/images/carousel5.jpg","/static/LIT-2027/assets/images/carousel6.jpg","/static/LIT-2027/assets/images/lit_logo.png","/static/LIT-2027/assets/images/logo-schedulix-workload-automation.png","/static/LIT-2027/assets/images/logo_small.png","/static/LIT-2027/assets/images/luga.svg","/static/LIT-2027/assets/images/plan.png","/static/LIT-2027/assets/images/tha.svg","/static/LIT-2027/assets/js/main.js?t=1796671980","/static/LIT-2027/assets/js/maps/location.js","/static/LIT-2027/assets/js/conference.bundle.js?v=782f55be9f","/static/LIT-2027/assets/js/rolldown-runtime-BWaJ3C7D.bundle.js"]
+}
