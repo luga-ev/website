@@ -18,6 +18,7 @@ Falls Sie Fragen zu unserem Verein haben, wenden Sie sich bitte an info@luga.de.
 
 |||
 |-|-|
+|17. April 2026|[23. Augsburger Linux-Infotag 2027](/Aktionen/LIT-2027/)|
 |2. Dezember 2026|[Dezembertreffen 2026](/Treffen/Termine/12_2026/)|
 |13. Januar 2027|[Januartreffen 2027](/Treffen/Termine/01_2027/)|
 |3. Februar 2027|[Februartreffen 2027](/Treffen/Termine/02_2027/)|
