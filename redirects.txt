@@ -176,3 +176,4 @@ Redirect permanent /Aktionen/LIT-2023 https://www.luga.de/static/LIT-2023/
 Redirect permanent /Aktionen/LIT-2024 https://www.luga.de/static/LIT-2024/
 Redirect permanent /Aktionen/LIT-2025 https://www.luga.de/static/LIT-2025/
 Redirect permanent /Aktionen/LIT-2026 https://www.luga.de/static/LIT-2026/
+Redirect permanent /Aktionen/LIT-2027 https://www.luga.de/static/LIT-2027/
